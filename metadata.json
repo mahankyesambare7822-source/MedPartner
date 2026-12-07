@@ -1,0 +1,6 @@
+{
+  "name": "MedPartner",
+  "description": "ABHA-Based Consent-Driven Health Record Exchange Portal (ABDM Demo) for Reception, Patient, Doctor, and Admin Audit workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
